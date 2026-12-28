@@ -154,6 +154,10 @@ running inside the org.
 
 ---
 
+## Contributors
+
+- [@JasonRoy599](https://github.com/JasonRoy599)
+
 ## Deployment notes
 
 Deployed and verified against `YOUR-DOMAIN` on 2026-07-27: all metadata live,
